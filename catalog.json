@@ -1,0 +1,83 @@
+[
+  {
+    "id": 0,
+    "name": "Breeze Linen Shirt",
+    "color": "Sky blue",
+    "category": "Shirts",
+    "price": 1199,
+    "new": true,
+    "detail": "A relaxed linen shirt with an open collar and sleeves that roll easily. Pair it with light trousers on warm days."
+  },
+  {
+    "id": 1,
+    "name": "Oversized Crew Tee",
+    "color": "Washed black",
+    "category": "T-Shirts",
+    "price": 799,
+    "mrp": 999,
+    "detail": "Heavy cotton jersey with a roomy cut, dropped shoulders and a ribbed neckline."
+  },
+  {
+    "id": 2,
+    "name": "Relaxed Straight Jeans",
+    "color": "Mid blue",
+    "category": "Jeans",
+    "price": 1899,
+    "new": true,
+    "detail": "Faded cotton denim with a straight leg, five pockets and an easy mid-rise waist."
+  },
+  {
+    "id": 3,
+    "name": "Canvas Utility Jacket",
+    "color": "Sand",
+    "category": "Jackets",
+    "price": 2499,
+    "new": true,
+    "detail": "A lightweight cotton layer with a pointed collar and twin chest pockets. Wear it open over your favourite tee."
+  },
+  {
+    "id": 4,
+    "name": "Resort Collar Shirt",
+    "color": "Forest green",
+    "category": "Shirts",
+    "price": 1099,
+    "mrp": 1499,
+    "detail": "A short-sleeved summer shirt with a camp collar and a straight hem for wearing untucked."
+  },
+  {
+    "id": 5,
+    "name": "Textured Knit Tee",
+    "color": "Ivory",
+    "category": "T-Shirts",
+    "price": 999,
+    "new": true,
+    "detail": "Fine vertical ribbing gives this soft cotton knit a little stretch and a clean drape."
+  },
+  {
+    "id": 6,
+    "name": "Loose Fit Jeans",
+    "color": "Vintage black",
+    "category": "Jeans",
+    "price": 1599,
+    "mrp": 1999,
+    "detail": "Roomy through the thigh with a loose leg and a washed black finish."
+  },
+  {
+    "id": 7,
+    "name": "Classic Denim Jacket",
+    "color": "Light blue",
+    "category": "Jackets",
+    "price": 2199,
+    "mrp": 2799,
+    "detail": "A traditional denim layer with a faded wash, metal buttons and adjustable waist tabs."
+  },
+  {
+    "id": 8,
+    "name": "Drop Shoulder Tee",
+    "color": "Cocoa",
+    "category": "T-Shirts",
+    "price": 899,
+    "new": true,
+    "detail": "A boxy everyday T-shirt with a relaxed sleeve and a smooth cotton finish."
+  }
+]

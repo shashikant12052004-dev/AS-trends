@@ -1,0 +1,7 @@
+dist/
+site.tar.gz
+
+instance/
+__pycache__/
+.venv/
+.env
